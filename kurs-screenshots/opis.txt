@@ -1,0 +1,6 @@
+01-oferty-desktop.png | https://doroboty-ai-alicja.netlify.app/#/oferty | Lista ofert pracy z wyszukiwarką, kategoriami Build/Apply/Lead i filtrami "Po Twojemu" (desktop 1440 px).
+02-oferta-szczegoly-desktop.png | https://doroboty-ai-alicja.netlify.app/#/oferty/ai-product-manager | Szczegóły oferty AI Product Manager w BrightLabs z widełkami wynagrodzenia, opisem roli i przyciskiem aplikowania.
+03-pracodawca-kandydaci-desktop.png | https://doroboty-ai-alicja.netlify.app/#/app/kandydaci | Strefa pracodawcy (rekruterka Karolina Wiśniewska): lista kandydatów z etapem procesu, Match Score i podsumowaniem.
+04-pracodawca-karta-co-zrobilem-sam-desktop.png | https://doroboty-ai-alicja.netlify.app/#/app/kandydaci/application-example | Rekruterka widzi aplikację Marka Nowaka z kartą "Co zrobiłem sam" (projekt, moja część, rezultat, użycie), notatką rekrutacyjną i zmianą etapu.
+05-kandydat-aplikacja-desktop.png | https://doroboty-ai-alicja.netlify.app/#/app/aplikacje/application-example | Strefa kandydata (Marek Nowak): wysłana aplikacja z kartą "Co zrobiłem sam", historią procesu i możliwością wycofania aplikacji.
+06-oferty-mobile.png | https://doroboty-ai-alicja.netlify.app/#/oferty | Lista ofert pracy na telefonie (390×844 px) z wyszukiwarką, kategoriami i przyciskiem filtrów.
